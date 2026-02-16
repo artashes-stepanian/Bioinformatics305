@@ -1,0 +1,2 @@
+git restore lab_disaster/experiment.log 
+
