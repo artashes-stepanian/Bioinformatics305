@@ -1,0 +1,132 @@
+ 490  git init
+ 491  git add .
+ 492  git commit -m "initial commit"
+ 493  git remote add origin https://github.com/artashes-stepanian/python_project_year_3
+ 494  git commit -m "initial commit"
+ 495  git remote add origin https://github.com/artashes-stepanian/python_project_year_3
+ 496  git commit -m "initial commit"
+ 497  git branch -M main
+ 498  git push -u origin main
+ 637  git status
+ 638  git add README.md
+ 639  git status
+ 642  git commit -m 
+ 643  git commit -m '[Add] Readme'
+ 648  git commit -m '[Add] Readme'
+ 649  git push -u origin main
+ 850  git init
+ 851  git add README.md 
+ 852  git commit -m "first commit"
+ 853  git branch -M main
+ 854  git remote add origin git@github.com:artashes-stepanian/Seminars2026.git
+ 855  git push -u origin main
+ 856  git remote add origin git@github.com:artashes-stepanian/Seminars2026.git
+ 857  git push -u origin main
+ 858  git -v
+ 859  git checkout -b develop
+ 863  git add data/samples.tsv
+ 864  git commit -m "Add samples.tsv with sample data"
+ 865  git log --oneline -5    # Последние 5 коммитов [web:59]
+ 866  git show
+ 867  git remote -v
+ 869  git checkout main
+ 872  Разница между git log и git show:
+ 873  git log:
+ 876  Пример: git log --oneline -n 3
+ 877  git show:
+ 880  Пример: git show HEAD~1 (предыдущий коммит)
+ 884  git add diff.file
+ 885  git commit -m "Describe git log vs show in diff.file"
+ 887  git push origin main
+ 888  git checkout develop
+ 889  git push -u origin develop
+ 890  git checkout develop
+ 899  git add scripts/
+ 900  git commit -m "Add script fils to scripts directory"
+ 901  git log --oneline -3
+ 902  git revert HEAD --no-edit
+ 903  git show HEAD > git_show_output.txt
+ 904  cat git_show_output.txt
+ 905  # Добавляем файл с выводом git show
+ 906  git add git_show_output.txt
+ 908  git commit -m "Add git show output for revert commit"
+ 910  git push origin develop
+ 912  git log --oneline -5
+ 914  git status
+ 916  git diff develop origin/develop
+ 938* git clone https://github.com/Weakne55/Bioinformatics305/tree/master
+ 939  git clone https://github.com/Weakne55/Bioinformatics305.git
+ 942  git remote remove origin
+ 943  git remote add origin _bioinf_hw_1
+ 945  git -u origin main
+ 947  git remote add origin https://github.com/artashes-stepanian/bioinf_hw_1
+ 948  git remote remove origin
+ 949  git remote add origin https://github.com/artashes-stepanian/bioinf_hw_1
+ 950  git remote -v
+ 964  git fetch origin
+ 969  git reset --hard origin/main
+ 971  rm -rf .git
+ 972  git init
+ 976  rm -rf .git
+ 978  git init
+ 979  git remote add origin https://github.com/Weakne55/Bioinformatics305.git
+ 983  git remote remove origin
+ 984  git remote add origin https://github.com/artashes-stepanian/Bioinformatics305
+ 989  git clone https://github.com/Weakne55/Bioinformatics305.git
+ 992  git remote remove origin 
+ 993  git remote add origin https://github.com/artashes-stepanian/Bioinformatics_HW_1
+1000  git commit -m "Cleanup temp files"
+1006  git checkout -b investigation
+1007  git commit -m "investigation extra TGCA"
+1012  rm -rf .git
+1013  git clone https://github.com/Weakne55/Bioinformatics305.git 
+1018  git clone https://github.com/Weakne55/Bioinformatics305.git 
+1022  git add .
+1023  git commit -m "Cleanup temp files"
+1027  git add .
+1028  git checkout -b investigation
+1029  git add .
+1030  git commit -m "infected reads in another file"
+1031  git push -u origin investigation
+1032  git remote remove origin
+1033  git remote add origin https://github.com/artashes-stepanian
+1034  git remote add origin https://github.com/artashes-stepanian/Bioinformatics305.git
+1035  git remote set-url origin https://github.com/artashes-stepanian/Bioinformatics305.git
+1036  git push -u origin investigation
+1037  git remote -v
+1038  git push -u origin investigation
+1039  git remote set-url origin git@github.com:artashes-stepanian/Bioinformatics305.git
+1040  git push -u origin investigation  # Без пароля!
+1046  git add.
+1047  git add .
+1053  git status
+1055  git status
+1058  git status
+1059  git restore lab_disaster/experiment.log 
+1060  git status
+git restore lab_disaster/experiment.log 
+1063  git add .
+1064  git checkout main
+1065  git checkout master
+1066  git add . 
+1067  git commit -m "command.txt added"
+1085  git add .
+1086  git commit -m "sort.txt added"
+1087  git checkout master
+1088  git merge investigation 
+1093  git add genes_fixed.csv 
+1099  git checkout -b cleaning
+1100  git add diskusage.file 
+1101  git commit -m "added diskusage.file"
+1102  git push -u origin cleaning
+1105  git add .
+1106  git commit -m "myfile.txt added"
+1108  git add . 
+1109  git commit --amend --no-edit
+1110  git log
+1112  git log
+1113  git log --oneline
+1115  git add amend.txt 
+1116  git commit -m "added amend.txt"
+1117  git push origin main
+1118  history | grep git | sed 's/^[0-9]* //' > report_commands.txt
